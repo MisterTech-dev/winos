@@ -1,0 +1,8 @@
+{
+  "app": "winosplayer",
+  "version": "0.2.2",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosplayer-0.2.2/WinOsPlayer-Setup-0.2.2.exe",
+  "sha256": "f1ec68b724801bedbd1021e8962735661e22bc4e8693061180bbfdae3e0fbad5",
+  "notes": "Les nouvelles versions viennent maintenant de GitHub, et leur origine est vérifiée avant l'installation.",
+  "signature": "027f5766e8818ffb5a791d488818fd49104cd293d3314c431da25b9bf621e6dffd6a6da42d1bb5898aac46c196a5645af4acca460f4810edddbde4887b0cc2e3"
+}

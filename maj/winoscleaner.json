@@ -1,0 +1,8 @@
+{
+  "app": "winoscleaner",
+  "version": "0.1.8",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winoscleaner-0.1.8/WinOsCleaner-Setup-0.1.8.exe",
+  "sha256": "4555212e115deaade109e3d4df9ba365d3618ccdeeb5e6ea151293d937238542",
+  "notes": "Les nouvelles versions viennent maintenant de GitHub, et leur origine est vérifiée avant l'installation.",
+  "signature": "40e2b328063f78e33d813b339ea8a3294505fa6c9f1930f6827e4c95fa9713fa4d01781127b27ac576945ffe120e41dd343e01f01791623aa35a89f0d1aa0001"
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Applications WinOs</title>
+<meta name="description" content="Six applications gratuites pour Windows 10 et 11 : fichiers, lecture, recherche, conversion, agrandissement d’images et nettoyage.">
+<meta name="claude:search" content="Page de téléchargement en français de six applications gratuites pour Windows : WinOsFiles, WinOsPlayer, WinOsFinder, WinOsConverter, WinOsUpscaler et WinOsCleaner. Page sombre : chaque application a sa présentation détaillée, plusieurs captures à agrandir et son bouton de téléchargement.">
+<link rel="icon" href="images/winosfiles-icone.png">
+<style>
+:root{color-scheme:dark;--fond:#0b0f16;--texte:#eef2f7;--doux:#b3bdca}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--fond)}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,6vw,64px);max-width:24ch}
+h2{font-size:clamp(29px,3.6vw,44px)}
+h3{font-size:19px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 16px;max-width:66ch}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:4px}
+.large{max-width:1320px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+header{padding-block:clamp(48px,8vw,104px) clamp(40px,6vw,72px)}
+header p{font-size:20px;color:var(--doux);margin:22px 0 0;max-width:56ch}
+nav ul{list-style:none;padding:0;margin:clamp(36px,5vw,60px) 0 0;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:16px;padding:14px 4px}
+nav img{width:min(96px,100%);height:auto;transition:transform .18s}
+nav a:hover img{transform:translateY(-6px)}
+nav a:hover span{text-decoration:underline;text-underline-offset:4px}
+.app{background:var(--f);padding-block:clamp(56px,7vw,104px)}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,4vw,64px);align-items:center}
+.nom{display:flex;align-items:center;gap:14px;font-weight:600;font-size:22px;margin:0 0 18px;color:var(--c)}
+.intro h2{margin-bottom:18px}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:8px}
+.zoom img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 0 0 1px rgb(255 255 255/.1),0 20px 50px rgb(0 0 0/.45)}
+.bouton{display:inline-block;font-family:inherit;font-size:17px;font-weight:600;line-height:1.2;color:#080b10;background:var(--c);border:0;border-radius:6px;padding:15px 22px;text-decoration:none;cursor:pointer;margin-top:6px}
+.bouton:hover{filter:brightness(1.12)}
+.fin{font-size:15px;margin:14px 0 0;color:var(--doux)}
+.vues{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(32px,4vw,48px) clamp(20px,2.6vw,36px);margin-top:clamp(44px,5vw,72px)}
+.vues .zoom img{aspect-ratio:var(--r);object-fit:cover;object-position:left top}
+.vues.quatre{grid-template-columns:repeat(2,1fr)}
+figure{margin:0}
+figcaption{margin-top:18px}
+figcaption p{margin:0;color:var(--doux);font-size:16px}
+.plus{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:32px clamp(28px,4vw,64px);margin-top:clamp(44px,5vw,64px);padding-top:32px;border-top:1px solid rgb(255 255 255/.18)}
+.plus ul{margin:12px 0 0;padding-left:1.1em;columns:2;column-gap:40px}
+.plus .limites ul{columns:1}
+.plus li{margin-bottom:9px;break-inside:avoid;color:var(--doux);font-size:16px}
+.plus li::marker{color:var(--c)}
+.suite{padding-block:clamp(56px,7vw,96px)}
+.suite h2{margin-bottom:20px}
+.suite p,.suite li{color:var(--doux)}
+.suite h3{color:var(--texte)}
+.etapes{padding:0;margin:32px 0;list-style:none;counter-reset:e;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.etapes li{counter-increment:e;border-top:3px solid var(--texte);padding-top:14px}
+.etapes li::before{content:counter(e);font-weight:700;font-size:28px;display:block;color:var(--texte)}
+.deux{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 64px}
+summary{cursor:pointer;font-weight:600;padding:12px 0}
+dt{font-weight:600;margin-top:12px}dd{margin:0}
+code{font-size:14px;overflow-wrap:anywhere}
+footer{border-top:1px solid rgb(255 255 255/.18);padding-block:40px}
+footer p{margin:0 0 8px;font-size:15px;max-width:80ch;color:var(--doux)}
+dialog{border:0;padding:0;background:none;max-width:min(96vw,1480px);max-height:94vh}
+dialog::backdrop{background:rgb(0 0 0/.86)}
+dialog img{display:block;max-width:100%;max-height:84vh;border-radius:8px;margin:auto}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#fff;padding:12px 2px}
+dialog button{font:inherit;font-weight:600;color:#080b10;background:#fff;border:0;border-radius:6px;padding:10px 18px;min-height:44px;cursor:pointer}
+.apercu{position:sticky;top:0;z-index:2;margin:0;max-width:none;background:#ffd84d;color:#080b10;text-align:center;padding:10px 16px;font-size:15px;font-weight:600}
+@media(max-width:900px){.intro,.plus{grid-template-columns:1fr}.vues{grid-template-columns:repeat(2,1fr)}.etapes{grid-template-columns:1fr;gap:20px}}
+@media(max-width:640px){nav ul{grid-template-columns:repeat(3,1fr)}nav a{font-size:14px}nav img{width:72px}.vues,.vues.quatre,.deux{grid-template-columns:1fr}.plus ul{columns:1}.bouton{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}nav img{transition:none}}
+</style>
+</head>
+<body>
+
+<header><div class="large">
+<h1>Six applications pour Windows, gratuites</h1>
+<p>Elles s’installent séparément, sans droits d’administrateur. Prenez seulement celles qui vous servent.</p>
+<nav aria-label="Applications"><ul>
+<li><a href="#winosfiles"><img src="images/winosfiles-icone.png" alt="" width="96" height="96"><span>WinOsFiles</span></a></li>
+<li><a href="#winosplayer"><img src="images/winosplayer-icone.png" alt="" width="96" height="96"><span>WinOsPlayer</span></a></li>
+<li><a href="#winosfinder"><img src="images/winosfinder-icone.png" alt="" width="96" height="96"><span>WinOsFinder</span></a></li>
+<li><a href="#winosconverter"><img src="images/winosconverter-icone.png" alt="" width="96" height="96"><span>WinOsConverter</span></a></li>
+<li><a href="#winosupscaler"><img src="images/winosupscaler-icone.png" alt="" width="96" height="96"><span>WinOsUpscaler</span></a></li>
+<li><a href="#winoscleaner"><img src="images/winoscleaner-icone.png" alt="" width="96" height="96"><span>WinOsCleaner</span></a></li>
+</ul></nav>
+</div></header>
+<main>
+<section class="app" id="winosfiles" style="--c:#5fa4ff;--f:#0a1a35;--r:1480/860"><div class="large">
+<div class="intro"><div>
+<p class="nom"><img src="images/winosfiles-icone.png" alt="" width="44" height="44">WinOsFiles</p>
+<h2>Trier ses images et ses vidéos sans les ouvrir une à une</h2>
+<p>Un gestionnaire de fichiers pensé pour les photographes, graphistes et vidéastes. Les vignettes, l’aperçu et vos notes tiennent dans la même fenêtre.</p><p>Donnez de 1 à 5 étoiles, une couleur, des étiquettes ou un drapeau « retenu ». Le filtre retrouve ensuite ces fichiers, même rangés dans des sous-dossiers.</p>
+<a class="bouton" href="https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.4.4/WinOsFiles-Setup-0.4.4.exe">Télécharger WinOsFiles 0.4.4</a>
+<p class="fin">Version 0.4.4, 23,1 Mo. Windows 10 et 11, 64 bits.</p></div>
+<button class="zoom" type="button" data-titre="WinOsFiles" aria-label="Agrandir la capture : WinOsFiles"><img src="images/winosfiles.webp" alt="Fenêtre principale de WinOsFiles avec des fichiers de démonstration" loading="lazy"></button></div>
+<div class="vues">
+<figure><button class="zoom" type="button" data-titre="Choisir la meilleure photo" aria-label="Agrandir la capture : Choisir la meilleure photo"><img src="images/winosfiles-revue.webp" alt="WinOsFiles : choisir la meilleure photo" loading="lazy"></button><figcaption><h3>Choisir la meilleure photo</h3><p>Le mode revue affiche de deux à neuf images côte à côte. Zoomer sur un détail dans l’une zoome au même endroit dans les autres. Le duel les oppose deux par deux jusqu’à la gagnante.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Comparer avant et après" aria-label="Agrandir la capture : Comparer avant et après"><img src="images/winosfiles-comparer.webp" alt="WinOsFiles : comparer avant et après" loading="lazy"></button><figcaption><h3>Comparer avant et après</h3><p>Glissez le rideau entre deux versions d’une image, d’une vidéo ou d’une séquence, ou affichez seulement leurs différences.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Renommer toute une série" aria-label="Agrandir la capture : Renommer toute une série"><img src="images/winosfiles-renommer.webp" alt="WinOsFiles : renommer toute une série" loading="lazy"></button><figcaption><h3>Renommer toute une série</h3><p>Composez un modèle avec un numéro, la date de prise de vue ou une étiquette. Chaque nouveau nom se vérifie et se corrige avant de valider.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Des collections qui se remplissent seules" aria-label="Agrandir la capture : Des collections qui se remplissent seules"><img src="images/winosfiles-criteres.webp" alt="WinOsFiles : des collections qui se remplissent seules" loading="lazy"></button><figcaption><h3>Des collections qui se remplissent seules</h3><p>Enregistrez une recherche, par exemple « au moins 4 étoiles ». Les fichiers y entrent et en sortent selon leurs notes, sans être déplacés.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Chercher une ambiance" aria-label="Agrandir la capture : Chercher une ambiance"><img src="images/winosfiles-moodboard.webp" alt="WinOsFiles : chercher une ambiance" loading="lazy"></button><figcaption><h3>Chercher une ambiance</h3><p>Disposez vos références librement sur un tableau, puis enregistrez-le en PNG.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Revenir en arrière" aria-label="Agrandir la capture : Revenir en arrière"><img src="images/winosfiles-historique.webp" alt="WinOsFiles : revenir en arrière" loading="lazy"></button><figcaption><h3>Revenir en arrière</h3><p>Chaque déplacement, copie, renommage ou note est inscrit dans l’historique. Annulez une étape, même après avoir fermé le logiciel.</p></figcaption></figure>
+</div>
+<div class="plus"><div><h3>Aussi dans WinOsFiles</h3><ul><li>Aperçu des images, des RAW, PSD, EXR, DPX, PDF, polices et vidéos</li><li>Survol d’une vidéo pour la parcourir sans la lire</li><li>Séquences d’images regroupées en une tuile, images manquantes signalées</li><li>Planche-contact exportée en pages A4</li><li>Couleurs principales d’une image, copiables ou enregistrées en .ase</li><li>Onglets, favoris et taille des dossiers</li><li>Annuler, rétablir et historique gardé après fermeture</li><li>Notes partagées avec d’autres logiciels par fichiers XMP, si vous l’activez</li></ul></div><div class="limites"><h3>À savoir avant d’installer</h3><ul><li>Vos notes restent dans WinOsFiles tant que l’échange XMP n’est pas activé.</li><li>ProRes et DNxHR se lisent sans le son, et demandent ffmpeg installé sur le PC.</li><li>Une suppression définitive (Maj + Suppr) ne s’annule pas.</li></ul></div></div>
+</div></section>
+<section class="app" id="winosplayer" style="--c:#ff6476;--f:#2b0a12;--r:870/502"><div class="large">
+<div class="intro"><div>
+<p class="nom"><img src="images/winosplayer-icone.png" alt="" width="44" height="44">WinOsPlayer</p>
+<h2>Regarder un film, ou une séquence image par image</h2>
+<p>Un lecteur pour les vidéos de tous les jours et pour les images de production : EXR, DPX, TIFF et PNG numérotés se lisent comme un film.</p><p>Le fichier en cours, ceux du même dossier et ses informations restent visibles. Le mode Cinéma ne garde que l’image, sur fond noir.</p>
+<a class="bouton" href="https://github.com/MisterTech-dev/winos/releases/download/winosplayer-0.2.2/WinOsPlayer-Setup-0.2.2.exe">Télécharger WinOsPlayer 0.2.2</a>
+<p class="fin">Version 0.2.2, 22,6 Mo. Windows 10 et 11, 64 bits.</p></div>
+<button class="zoom" type="button" data-titre="WinOsPlayer" aria-label="Agrandir la capture : WinOsPlayer"><img src="images/winosplayer.webp" alt="Fenêtre principale de WinOsPlayer avec des fichiers de démonstration" loading="lazy"></button></div>
+<div class="vues">
+<figure><button class="zoom" type="button" data-titre="Adapter l’image à la soirée" aria-label="Agrandir la capture : Adapter l’image à la soirée"><img src="images/winosplayer-modes.webp" alt="WinOsPlayer : adapter l’image à la soirée" loading="lazy"></button><figcaption><h3>Adapter l’image à la soirée</h3><p>Six modes tout faits, du noir et blanc aux scènes sombres plus lisibles, et un mode personnalisé avec cinq curseurs. Seul l’affichage change, jamais le film.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Chapitres et repères" aria-label="Agrandir la capture : Chapitres et repères"><img src="images/winosplayer-chapitres.webp" alt="WinOsPlayer : chapitres et repères" loading="lazy"></button><figcaption><h3>Chapitres et repères</h3><p>Sautez d’un chapitre à l’autre et posez vos propres repères pour retrouver un instant.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Sous-titres" aria-label="Agrandir la capture : Sous-titres"><img src="images/winosplayer-soustitres.webp" alt="WinOsPlayer : sous-titres" loading="lazy"></button><figcaption><h3>Sous-titres</h3><p>Ceux du fichier ou d’un fichier placé à côté, avec une taille réglable.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Lire une séquence d’images" aria-label="Agrandir la capture : Lire une séquence d’images"><img src="images/winosplayer-sequence.webp" alt="WinOsPlayer : lire une séquence d’images" loading="lazy"></button><figcaption><h3>Lire une séquence d’images</h3><p>Choisissez la cadence, avancez image par image et repérez les images absentes.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Contrôler les couleurs" aria-label="Agrandir la capture : Contrôler les couleurs"><img src="images/winosplayer-couleurs.webp" alt="WinOsPlayer : contrôler les couleurs" loading="lazy"></button><figcaption><h3>Contrôler les couleurs</h3><p>Exposition, profil de la caméra, forme d’onde et vecteurscope, avec la valeur du pixel sous la souris.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Ne garder que l’image" aria-label="Agrandir la capture : Ne garder que l’image"><img src="images/winosplayer-cinema.webp" alt="WinOsPlayer : ne garder que l’image" loading="lazy"></button><figcaption><h3>Ne garder que l’image</h3><p>Le mode Cinéma cache les panneaux et place le film sur fond noir. Le mode chaud adoucit les blancs.</p></figcaption></figure>
+</div>
+<div class="plus"><div><h3>Aussi dans WinOsPlayer</h3><ul><li>H.264, HEVC, VP9, AV1, MP3 et FLAC décodés avec Windows et la carte graphique</li><li>Boucle entre deux points et vitesse réglable</li><li>Capture de l’image en PNG, ou en EXR linéaire</li><li>Mini lecteur et fenêtre toujours devant</li><li>Playlists, favoris, étoiles et étiquettes</li><li>Reprise là où vous vous étiez arrêté</li></ul></div><div class="limites"><h3>À savoir avant d’installer</h3><ul><li>ProRes, DNxHR, MXF et les sous-titres intégrés demandent ffmpeg installé sur le PC.</li><li>HEVC et AV1 dépendent des extensions vidéo présentes dans votre Windows.</li><li>Blackmagic RAW et RED R3D ne sont pas lus. Le rendu ACES est approché.</li></ul></div></div>
+</div></section>
+<section class="app" id="winosfinder" style="--c:#35d0bc;--f:#06231f;--r:1160/720"><div class="large">
+<div class="intro"><div>
+<p class="nom"><img src="images/winosfinder-icone.png" alt="" width="44" height="44">WinOsFinder</p>
+<h2>Retrouver un fichier en écrivant une phrase</h2>
+<p>Tapez « vidéos de plus de 100 Mo modifiées cette année » : la phrase est comprise et les résultats s’affichent pendant la frappe. Ce qui a été compris apparaît sous la barre, et vous pouvez revenir à une recherche mot à mot.</p><p>WinOsFinder lit vos disques une première fois, puis suit les changements. Alt + Espace l’ouvre depuis n’importe quel logiciel.</p>
+<a class="bouton" href="https://github.com/MisterTech-dev/winos/releases/download/winosfinder-0.3.2/WinOsFinder-Setup-0.3.2.exe">Télécharger WinOsFinder 0.3.2</a>
+<p class="fin">Version 0.3.2, 21,4 Mo. Windows 10 et 11, 64 bits.</p></div>
+<button class="zoom" type="button" data-titre="WinOsFinder" aria-label="Agrandir la capture : WinOsFinder"><img src="images/winosfinder.webp" alt="Fenêtre principale de WinOsFinder avec des fichiers de démonstration" loading="lazy"></button></div>
+<div class="vues quatre">
+<figure><button class="zoom" type="button" data-titre="Décrire une image" aria-label="Agrandir la capture : Décrire une image"><img src="images/winosfinder-images.webp" alt="WinOsFinder : décrire une image" loading="lazy"></button><figcaption><h3>Décrire une image</h3><p>Écrivez ce que l’image montre, sans connaître son nom. Un modèle d’IA libre de Google compare vos images à la phrase, sur votre PC.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Chercher dans les documents" aria-label="Agrandir la capture : Chercher dans les documents"><img src="images/winosfinder-contenu.webp" alt="WinOsFinder : chercher dans les documents" loading="lazy"></button><figcaption><h3>Chercher dans les documents</h3><p>Textes, Word, Excel, PowerPoint, OpenDocument et PDF des dossiers choisis. Le texte des images et des PDF scannés peut aussi être lu.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Trouver les doublons" aria-label="Agrandir la capture : Trouver les doublons"><img src="images/winosfinder-doublons.webp" alt="WinOsFinder : trouver les doublons" loading="lazy"></button><figcaption><h3>Trouver les doublons</h3><p>Seuls les fichiers au contenu identique sont proposés. Une copie reste toujours en place.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Voir ce qui prend de la place" aria-label="Agrandir la capture : Voir ce qui prend de la place"><img src="images/winosfinder-espace.webp" alt="WinOsFinder : voir ce qui prend de la place" loading="lazy"></button><figcaption><h3>Voir ce qui prend de la place</h3><p>L’espace utilisé par dossier, calculé depuis la liste déjà connue, sans relire les disques.</p></figcaption></figure>
+</div>
+<div class="plus"><div><h3>Aussi dans WinOsFinder</h3><ul><li>Filtres par type : vidéos, images, audio, projets, documents, code, archives</li><li>Opérateurs pour les habitués : taille, date, jokers, expressions régulières</li><li>Aperçu du fichier choisi, vidéos comprises</li><li>Disques débranchés toujours cherchables</li><li>Séries d’images sélectionnées d’un geste</li><li>Dossiers et disques à laisser de côté</li></ul></div><div class="limites"><h3>À savoir avant d’installer</h3><ul><li>La recherche par description télécharge un modèle de 1,5 Go, seulement si vous l’activez.</li><li>La recherche dans le contenu est éteinte au départ : vous choisissez les dossiers.</li><li>Les dossiers réseau ne sont pas suivis.</li></ul></div></div>
+</div></section>
+<section class="app" id="winosconverter" style="--c:#ff7fae;--f:#2c0a1b;--r:1080/720"><div class="large">
+<div class="intro"><div>
+<p class="nom"><img src="images/winosconverter-icone.png" alt="" width="44" height="44">WinOsConverter</p>
+<h2>Convertir en déposant un fichier sur une roue</h2>
+<p>Faites glisser un fichier et tapez Maj : une roue s’ouvre sous la souris. Lâchez le fichier sur un format, la conversion démarre. Ctrl ouvre les outils, Alt aide à ranger.</p><p>Tout peut aussi se faire dans la fenêtre, avec la qualité et la taille de votre choix. Le résultat est un nouveau fichier : l’original n’est jamais remplacé.</p>
+<a class="bouton" href="https://github.com/MisterTech-dev/winos/releases/download/winosconverter-0.2.2/WinOsConverter-Setup-0.2.2.exe">Télécharger WinOsConverter 0.2.2</a>
+<p class="fin">Version 0.2.2, 25,1 Mo. Windows 10 et 11, 64 bits.</p></div>
+<button class="zoom" type="button" data-titre="WinOsConverter" aria-label="Agrandir la capture : WinOsConverter"><img src="images/winosconverter.webp" alt="Fenêtre principale de WinOsConverter avec des fichiers de démonstration" loading="lazy"></button></div>
+<div class="vues quatre">
+<figure><button class="zoom" type="button" data-titre="Une roue à votre goût" aria-label="Agrandir la capture : Une roue à votre goût"><img src="images/winosconverter-roue.webp" alt="WinOsConverter : une roue à votre goût" loading="lazy"></button><figcaption><h3>Une roue à votre goût</h3><p>Choisissez les pétales et leur ordre pour chaque genre de fichier, et les programmes où la roue reste fermée.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Vidéos avec toutes leurs langues" aria-label="Agrandir la capture : Vidéos avec toutes leurs langues"><img src="images/winosconverter-video.webp" alt="WinOsConverter : vidéos avec toutes leurs langues" loading="lazy"></button><figcaption><h3>Vidéos avec toutes leurs langues</h3><p>MP4, HEVC, AV1, WEBM, GIF, ProRes ou DNxHR, avec un réglage de taille. Les pistes audio et les sous-titres en texte sont gardés.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Suivre les conversions" aria-label="Agrandir la capture : Suivre les conversions"><img src="images/winosconverter-file.webp" alt="WinOsConverter : suivre les conversions" loading="lazy"></button><figcaption><h3>Suivre les conversions</h3><p>La file montre l’avancement et l’historique. Reprenez un résultat, ouvrez son dossier ou relancez la conversion.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Recettes et dossiers surveillés" aria-label="Agrandir la capture : Recettes et dossiers surveillés"><img src="images/winosconverter-recettes.webp" alt="WinOsConverter : recettes et dossiers surveillés" loading="lazy"></button><figcaption><h3>Recettes et dossiers surveillés</h3><p>Gardez un réglage en recette pour l’avoir sur la roue. Un dossier surveillé convertit chaque nouveau fichier qui arrive.</p></figcaption></figure>
+</div>
+<div class="plus"><div><h3>Aussi dans WinOsConverter</h3><ul><li>Images : JPG, WEBP, AVIF, PNG, TIFF, ICO et PDF</li><li>Recadrer, compresser, tourner, ajouter un fond dégradé</li><li>Retirer le GPS et les dates d’une photo</li><li>Lire le texte d’une image ou d’un PDF</li><li>Couper une vidéo, repérer ses changements de plan, tirer une image ou le son</li><li>Sons : niveau à −14 LUFS, bruit réduit, fondus, mono</li><li>Séquences EXR et DPX vers une vidéo</li><li>Documents, tableurs, présentations et fichiers texte</li><li>Réunir plusieurs fichiers en PDF ou en ZIP</li></ul></div><div class="limites"><h3>À savoir avant d’installer</h3><ul><li>Vidéos, sons et séquences demandent ffmpeg, environ 110 Mo, téléchargé avec votre accord.</li><li>Les documents demandent Microsoft Office ou LibreOffice.</li><li>Les sous-titres en images, comme ceux des Blu-ray, ne sont pas gardés dans les vidéos converties.</li></ul></div></div>
+</div></section>
+<section class="app" id="winosupscaler" style="--c:#80ccff;--f:#0a2133;--r:1380/860"><div class="large">
+<div class="intro"><div>
+<p class="nom"><img src="images/winosupscaler-icone.png" alt="" width="44" height="44">WinOsUpscaler</p>
+<h2>Agrandir une image jusqu’à 16 fois</h2>
+<p>Une IA rend du détail aux images trop petites ou trop floues. Le calcul se fait sur votre carte graphique : aucune image n’est envoyée.</p><p>Deux façons de faire : Précision reste fidèle à l’original, Créatif invente les matières qui manquent. Un curseur compare l’avant et l’après.</p>
+<a class="bouton" href="https://github.com/MisterTech-dev/winos/releases/download/winosupscaler-0.3.2/WinOsUpscaler-Setup-0.3.2.exe">Télécharger WinOsUpscaler 0.3.2</a>
+<p class="fin">Version 0.3.2, 20,2 Mo. Windows 10 et 11, 64 bits.</p></div>
+<button class="zoom" type="button" data-titre="WinOsUpscaler" aria-label="Agrandir la capture : WinOsUpscaler"><img src="images/winosupscaler.webp" alt="Fenêtre principale de WinOsUpscaler avec des fichiers de démonstration" loading="lazy"></button></div>
+<div class="vues quatre">
+<figure><button class="zoom" type="button" data-titre="Précision, pour rester fidèle" aria-label="Agrandir la capture : Précision, pour rester fidèle"><img src="images/winosupscaler-precision.webp" alt="WinOsUpscaler : précision, pour rester fidèle" loading="lazy"></button><figcaption><h3>Précision, pour rester fidèle</h3><p>Trois rendus : Photo, Photo nettoyée pour enlever le bruit et les traces du JPEG, Éclat pour les illustrations. L’affûtage et le grain se règlent sans relancer l’IA.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Chaque réglage est montré" aria-label="Agrandir la capture : Chaque réglage est montré"><img src="images/winosupscaler-aide.webp" alt="WinOsUpscaler : chaque réglage est montré" loading="lazy"></button><figcaption><h3>Chaque réglage est montré</h3><p>Passez la souris sur une icône « ? » : un avant et un après expliquent l’effet du curseur.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Créatif, pour enrichir" aria-label="Agrandir la capture : Créatif, pour enrichir"><img src="images/winosupscaler-creatif.webp" alt="WinOsUpscaler : créatif, pour enrichir" loading="lazy"></button><figcaption><h3>Créatif, pour enrichir</h3><p>Créativité, ressemblance, finesse des motifs et lumière se dosent. Une phrase facultative décrit les matières voulues.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Savoir combien de temps il reste" aria-label="Agrandir la capture : Savoir combien de temps il reste"><img src="images/winosupscaler-attente.webp" alt="WinOsUpscaler : savoir combien de temps il reste" loading="lazy"></button><figcaption><h3>Savoir combien de temps il reste</h3><p>Le temps restant s’affiche pendant le calcul, et vous pouvez l’arrêter. Le résultat est un nouveau fichier : l’original ne change pas.</p></figcaption></figure>
+</div>
+<div class="plus"><div><h3>Aussi dans WinOsUpscaler</h3><ul><li>Facteurs ×1, ×2, ×4, ×8 et ×16</li><li>Essai rapide sur une zone avant de lancer toute l’image</li><li>Débruitage avant l’agrandissement</li><li>Protection des visages</li><li>Zones à peindre pour choisir où l’IA peut inventer</li><li>Plusieurs images à la suite</li><li>Fonctionne sans connexion une fois les modèles téléchargés</li><li>Dossiers des modèles et des résultats au choix</li><li>Enregistrement en PNG, TIFF, JPG ou PSD</li></ul></div><div class="limites"><h3>À savoir avant d’installer</h3><ul><li>Une carte graphique NVIDIA est obligatoire.</li><li>Le moteur et les modèles pèsent plusieurs gigaoctets, jusqu’à 21 Go si vous utilisez tous les modes.</li><li>En Créatif, les petits textes sont réinventés, donc faux. Un visage de moins de 48 pixels de large est redessiné et peut ne plus ressembler à la personne.</li><li>Résultat de 350 millions de pixels au plus.</li></ul></div></div>
+</div></section>
+<section class="app" id="winoscleaner" style="--c:#8bdc6c;--f:#0c2310;--r:1240/800"><div class="large">
+<div class="intro"><div>
+<p class="nom"><img src="images/winoscleaner-icone.png" alt="" width="44" height="44">WinOsCleaner</p>
+<h2>Libérer de la place en sachant ce qui part</h2>
+<p>L’analyse classe ce qui peut partir par origine et par risque : sans risque, à vérifier, ou programme à fermer d’abord. Chaque catégorie est expliquée avant de choisir.</p><p>Par défaut, vos fichiers vont à la Corbeille et peuvent être remis en place. Le registre n’est jamais « nettoyé ».</p>
+<a class="bouton" href="https://github.com/MisterTech-dev/winos/releases/download/winoscleaner-0.1.8/WinOsCleaner-Setup-0.1.8.exe">Télécharger WinOsCleaner 0.1.8</a>
+<p class="fin">Version 0.1.8, 16,7 Mo. Windows 10 et 11, 64 bits.</p></div>
+<button class="zoom" type="button" data-titre="WinOsCleaner" aria-label="Agrandir la capture : WinOsCleaner"><img src="images/winoscleaner.webp" alt="Fenêtre principale de WinOsCleaner avec des fichiers de démonstration" loading="lazy"></button></div>
+<div class="vues quatre">
+<figure><button class="zoom" type="button" data-titre="Comprendre avant de supprimer" aria-label="Agrandir la capture : Comprendre avant de supprimer"><img src="images/winoscleaner-risque.webp" alt="WinOsCleaner : comprendre avant de supprimer" loading="lazy"></button><figcaption><h3>Comprendre avant de supprimer</h3><p>Chaque catégorie dit ce qu’elle contient, ce que vous gardez et ce qui change ensuite. Un programme ouvert est signalé, et ses fichiers ne sont pas cochés.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Explorer l’espace disque" aria-label="Agrandir la capture : Explorer l’espace disque"><img src="images/winoscleaner-disque.webp" alt="WinOsCleaner : explorer l’espace disque" loading="lazy"></button><figcaption><h3>Explorer l’espace disque</h3><p>Un disque ou un dossier devient une carte : plus un bloc est grand, plus il prend de place. Entrez dedans pour trouver le responsable.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Comparer les doublons" aria-label="Agrandir la capture : Comparer les doublons"><img src="images/winoscleaner-doublons.webp" alt="WinOsCleaner : comparer les doublons" loading="lazy"></button><figcaption><h3>Comparer les doublons</h3><p>Les fichiers sont comparés octet par octet. Il en reste toujours au moins un exemplaire.</p></figcaption></figure>
+<figure><button class="zoom" type="button" data-titre="Garder la main" aria-label="Agrandir la capture : Garder la main"><img src="images/winoscleaner-reglages.webp" alt="WinOsCleaner : garder la main" loading="lazy"></button><figcaption><h3>Garder la main</h3><p>Corbeille ou suppression définitive, dossiers à ne jamais toucher, taille des gros fichiers : tout se règle.</p></figcaption></figure>
+</div>
+<div class="plus"><div><h3>Aussi dans WinOsCleaner</h3><ul><li>Fichiers temporaires, caches des navigateurs et des applications, rapports de plantage</li><li>Caches des logiciels de création, des jeux et des outils de développement</li><li>Modèles d’IA et installateurs oubliés</li><li>Désinstallation d’applications, puis recherche de leurs restes</li><li>Programmes lancés avec Windows, à couper ou remettre</li><li>Processus ouverts, connexions, extensions des navigateurs et autorisations</li></ul></div><div class="limites"><h3>À savoir avant d’installer</h3><ul><li>Le nettoyage du système est définitif et demande l’accord de Windows.</li><li>La place mise à la Corbeille n’est rendue qu’une fois celle-ci vidée.</li><li>Un programme ouvert garde ses fichiers : fermez-le avant de nettoyer son cache.</li></ul></div></div>
+</div></section>
+
+<section class="suite" id="avertissement"><div class="large">
+<h2>Windows va afficher un avertissement</h2>
+<p>Ces applications ne sont pas signées par un certificat payant. Windows ne connaît donc pas leur éditeur et peut afficher « Windows a protégé votre ordinateur » à l’ouverture de l’installateur. Cet écran signifie que l’éditeur est inconnu, pas qu’un virus a été trouvé.</p>
+<ol class="etapes">
+<li><h3>Téléchargez depuis cette page</h3>Un fichier du même nom trouvé ailleurs peut avoir été modifié.</li>
+<li><h3>Vérifiez l’empreinte, si vous le souhaitez</h3>Elle confirme que votre fichier est identique à celui publié ici.</li>
+<li><h3>Ouvrez l’installateur</h3>Si l’avertissement apparaît, cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».</li>
+</ol>
+<p>Si vous préférez ne pas passer outre cet avertissement, n’installez pas l’application. Sur certains PC, le contrôle intelligent des applications bloque les programmes non signés sans proposer ce choix.</p>
+<details><summary>Empreintes SHA-256 des installateurs</summary>
+<p>Dans PowerShell, tapez <code>Get-FileHash</code>, un espace, puis glissez le fichier dans la fenêtre et validez.</p>
+<dl><dt>WinOsFiles-Setup-0.4.4.exe</dt><dd><code>b8389e084cb3c61d97d5bf13d271bc54ee2b9cc7eaf45f1d75ba26f21e74c0eb</code></dd>
+<dt>WinOsPlayer-Setup-0.2.2.exe</dt><dd><code>f1ec68b724801bedbd1021e8962735661e22bc4e8693061180bbfdae3e0fbad5</code></dd>
+<dt>WinOsFinder-Setup-0.3.2.exe</dt><dd><code>fcfc5fe4e68570f689db08ce8cde5617947eec0cef960b1e8bc73978825070b9</code></dd>
+<dt>WinOsConverter-Setup-0.2.2.exe</dt><dd><code>a5c0d71c026125a5c06ac2fa5a1f76459b9e0079755f12181b97fc065d783f1e</code></dd>
+<dt>WinOsUpscaler-Setup-0.3.2.exe</dt><dd><code>50ca9d7411b5b308cc63e5f3c5d06fcb6d3787202a3dd370cafb70a3655146ec</code></dd>
+<dt>WinOsCleaner-Setup-0.1.8.exe</dt><dd><code>4555212e115deaade109e3d4df9ba365d3618ccdeeb5e6ea151293d937238542</code></dd>
+</dl></details>
+</div></section>
+<section class="suite" id="questions" style="padding-top:0"><div class="large">
+<h2>Avant d’installer</h2>
+<div class="deux">
+<div><h3>Vos fichiers restent sur votre PC</h3><p>Aucun compte n’est demandé et vos fichiers ne sont pas envoyés. Internet sert à chercher les mises à jour et à télécharger les outils ou modèles d’IA que vous acceptez.</p></div>
+<div><h3>Chaque application est indépendante</h3><p>Installer, mettre à jour ou désinstaller l’une ne change rien aux autres.</p></div>
+<div><h3>Désinstaller</h3><p>Ouvrez Paramètres, Applications, Applications installées. Vos réglages sont gardés, sauf si vous demandez leur suppression.</p></div>
+<div><h3>Logiciels utilisés</h3><p>Les applications s’appuient sur des bibliothèques libres. ffmpeg et les modèles d’IA ne sont pas inclus : ils viennent de leurs sites d’origine, sous leurs propres licences.</p></div>
+</div></div></section>
+</main>
+<footer><div class="large"><p>Applications WinOs, par MisterTech-dev. Projet indépendant, sans lien avec Microsoft.</p><p>Windows est une marque de Microsoft. Les images visibles dans les captures ont été créées par IA pour la démonstration.</p></div></footer>
+<dialog id="grand" aria-label="Capture agrandie"><form method="dialog"><span></span><button>Fermer</button></form><img alt=""></dialog>
+<script>{
+const a=document.getElementById('apercu'),d=document.getElementById('grand');
+if(a)for(const b of document.querySelectorAll('[data-apercu]'))b.addEventListener('click',()=>{a.textContent='Pas encore en ligne : ce bouton téléchargera l’installateur après la publication.'});
+for(const b of document.querySelectorAll('.zoom'))b.addEventListener('click',()=>{const i=b.querySelector('img'),g=d.querySelector('img');g.src=i.src;g.alt=i.alt;d.querySelector('span').textContent=b.dataset.titre;d.showModal()});
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+}</script>
+</body>
+</html>

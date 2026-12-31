@@ -1,0 +1,8 @@
+{
+  "app": "winosfiles",
+  "version": "0.4.4",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.4.4/WinOsFiles-Setup-0.4.4.exe",
+  "sha256": "b8389e084cb3c61d97d5bf13d271bc54ee2b9cc7eaf45f1d75ba26f21e74c0eb",
+  "notes": "Les nouvelles versions viennent maintenant de GitHub, et leur origine est vérifiée avant l'installation.",
+  "signature": "1f431dff1fa8a6c72a218d9521f105dcf47f03b67a286b516fe67527d54d5faf77be82568a9074df0f7222ad78c99ae1d35ecac833f14bd83001aba1dacf5918"
+}

@@ -1,0 +1,8 @@
+{
+  "app": "winosconverter",
+  "version": "0.2.2",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosconverter-0.2.2/WinOsConverter-Setup-0.2.2.exe",
+  "sha256": "a5c0d71c026125a5c06ac2fa5a1f76459b9e0079755f12181b97fc065d783f1e",
+  "notes": "Les nouvelles versions viennent maintenant de GitHub, et leur origine est vérifiée avant l'installation.",
+  "signature": "0d622cbddfc294248e1d4bc9b61d3cb81d9013597feb9e41c90543e10b0623eaca1d60de1ef8115b32d141cc31bb042c5ea76874a3c06c0f51dd287f301ca98e"
+}

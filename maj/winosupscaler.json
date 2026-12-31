@@ -1,0 +1,8 @@
+{
+  "app": "winosupscaler",
+  "version": "0.3.2",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosupscaler-0.3.2/WinOsUpscaler-Setup-0.3.2.exe",
+  "sha256": "50ca9d7411b5b308cc63e5f3c5d06fcb6d3787202a3dd370cafb70a3655146ec",
+  "notes": "Les nouvelles versions viennent maintenant de GitHub, et leur origine est vérifiée avant l'installation.",
+  "signature": "b4f95ded0dd5d5f0ab0444aeefc8b29c0cab95f2f4e04e3e9152a2950c1706882641ecb8b244799c4de1d391cdcfd9ba76783a5b2b567f1478bd390d4ca90791"
+}

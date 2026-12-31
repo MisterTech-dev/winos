@@ -1,0 +1,8 @@
+{
+  "app": "winosfinder",
+  "version": "0.3.2",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfinder-0.3.2/WinOsFinder-Setup-0.3.2.exe",
+  "sha256": "fcfc5fe4e68570f689db08ce8cde5617947eec0cef960b1e8bc73978825070b9",
+  "notes": "Les nouvelles versions viennent maintenant de GitHub, et leur origine est vérifiée avant l'installation.",
+  "signature": "47241307d03989086008868b244c38c4aba21b117eeed60e5a24080a7bd5187848233ccea763458c9116aacb5c0ed01f31da2d1ad83608e8fd650f2b63d5c1bc"
+}
