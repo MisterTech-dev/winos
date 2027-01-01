@@ -1,8 +1,8 @@
 {
   "app": "winosfiles",
-  "version": "0.5.0",
-  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.5.0/WinOsFiles-Setup-0.5.0.exe",
-  "sha256": "734b9a9ab8bc9b76c9435bfa89dbae26aafd57a2f5f844c4785b37e7c8fbf97c",
-  "notes": "Double volet avec les différences entre deux dossiers, archives ZIP, 7z et RAR ouvertes comme des dossiers, et Windows + E au choix dans les Réglages.",
-  "signature": "49a7153f0a23f1e1d13f50cd9f4c1b7dc4012d84bc3954b7fcd84206792c1f627a0019d66961b3170d89a74cea2cb075432d2cc39a19e273ede4711280060c41"
+  "version": "0.5.1",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.5.1/WinOsFiles-Setup-0.5.1.exe",
+  "sha256": "69583fc07ee4b8cf26ec595640a19eb78907662d479aac320b6246944f9b5ee7",
+  "notes": "Fermer le dernier onglet affiche « Ce PC » au lieu de fermer WinOsFiles.",
+  "signature": "537285f5162de9154ab42b8554356d1c431f2456e392355ce41a5bacd8c181094709337d4dd61d89b4c34fa7afc2ef792d021dbf5f7fb3c7bce4521063a41d00"
 }
