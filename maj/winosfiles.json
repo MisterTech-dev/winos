@@ -1,8 +1,8 @@
 {
   "app": "winosfiles",
-  "version": "0.4.4",
-  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.4.4/WinOsFiles-Setup-0.4.4.exe",
-  "sha256": "b8389e084cb3c61d97d5bf13d271bc54ee2b9cc7eaf45f1d75ba26f21e74c0eb",
-  "notes": "Les nouvelles versions viennent maintenant de GitHub, et leur origine est vérifiée avant l'installation.",
-  "signature": "1f431dff1fa8a6c72a218d9521f105dcf47f03b67a286b516fe67527d54d5faf77be82568a9074df0f7222ad78c99ae1d35ecac833f14bd83001aba1dacf5918"
+  "version": "0.5.0",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.5.0/WinOsFiles-Setup-0.5.0.exe",
+  "sha256": "734b9a9ab8bc9b76c9435bfa89dbae26aafd57a2f5f844c4785b37e7c8fbf97c",
+  "notes": "Double volet avec les différences entre deux dossiers, archives ZIP, 7z et RAR ouvertes comme des dossiers, et Windows + E au choix dans les Réglages.",
+  "signature": "49a7153f0a23f1e1d13f50cd9f4c1b7dc4012d84bc3954b7fcd84206792c1f627a0019d66961b3170d89a74cea2cb075432d2cc39a19e273ede4711280060c41"
 }
