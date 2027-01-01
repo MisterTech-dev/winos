@@ -1,8 +1,8 @@
 {
   "app": "winosfiles",
-  "version": "0.5.1",
-  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.5.1/WinOsFiles-Setup-0.5.1.exe",
-  "sha256": "69583fc07ee4b8cf26ec595640a19eb78907662d479aac320b6246944f9b5ee7",
-  "notes": "Fermer le dernier onglet affiche « Ce PC » au lieu de fermer WinOsFiles.",
-  "signature": "537285f5162de9154ab42b8554356d1c431f2456e392355ce41a5bacd8c181094709337d4dd61d89b4c34fa7afc2ef792d021dbf5f7fb3c7bce4521063a41d00"
+  "version": "0.5.2",
+  "url": "https://github.com/MisterTech-dev/winos/releases/download/winosfiles-0.5.2/WinOsFiles-Setup-0.5.2.exe",
+  "sha256": "3c7d3dc6ee1b283d3784d7a339324605c908b0bb8ae896a38206187f44673142",
+  "notes": "Le bouton « Comparer » compare aussi un fichier de chaque volet, et dit ce qui manque au lieu de rester grisé.",
+  "signature": "07aecbf2ef5bd77819059d83045f89f76a1a65c59f2a5b60e2d14807e6f27d8e988c62ac52c5eff915b6d747583d95269d22744912433b76ec5df6cf0b4537a5"
 }
